@@ -18,6 +18,16 @@ function Home() {
           books.
         </Link>
       </div>
+      <div className="homepage-div-section">
+        <Link to="/movies" className="a-link">
+          movies.
+        </Link>
+      </div>
+      <div className="homepage-div-section">
+        <Link to="/music" className="a-link">
+          music.
+        </Link>
+      </div>
     </div>
   );
 }
